@@ -14,9 +14,13 @@
 
 ### Install Aerospace
 <code>brew install --cask nikitabobko/tap/aerospace</code>
+Link the config from this repo
+<code>ln -s ~/Home/github/dotfiles/aerospace/aerospace.toml ~/.aerospace.toml</code>
+Turn off "Displays have separate Spaces", then log out and back in (prevents focus jumping to another window of the same app on a different monitor, see [AeroSpace #101](https://github.com/nikitabobko/AeroSpace/issues/101))
+<code>defaults write com.apple.spaces spans-displays -bool true && killall SystemUIServer</code>
 
 ### Install 1Password
-<code>brew install --case 1password</code>
+<code>brew install --cask 1password</code>
 
 ### Install Cursor 
 <code>brew install --cask cursor</code>

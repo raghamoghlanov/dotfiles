@@ -75,7 +75,7 @@ on-mode-changed = []
     outer.right =      0
 
 [workspace-to-monitor-force-assignment]
-    1 = 'secondary'
+    1 = 'built-in'
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
